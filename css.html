@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الملف الشخصي - ريحانة</title>
+    <!-- استدعاء خط عربي حديث من Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* إعدادات الصفحة العامة */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #0b1120; /* خلفية داكنة بطابع تقني */
+            color: #e2e8f0;
+            line-height: 1.8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* الحاوية الرئيسية (بطاقة الملف الشخصي) */
+        .profile-card {
+            background-color: #1e293b;
+            max-width: 650px;
+            width: 100%;
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid #334155;
+            text-align: center;
+        }
+
+        /* تنسيق الصورة الشخصية أو الرمز */
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #38bdf8;
+            box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* العنوان الرئيسي */
+        h1 {
+            color: #38bdf8;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        /* الفقرة التعريفية */
+        .bio {
+            font-size: 16px;
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        .bio strong {
+            color: #38bdf8;
+            font-weight: 700;
+        }
+
+        /* الفاصل الأفقي */
+        hr {
+            border: none;
+            height: 1px;
+            background: linear-gradient(to left, transparent, #334155, transparent);
+            margin: 25px 0;
+        }
+
+        /* تنسيق الأقسام الداخلية */
+        .section {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #f8fafc;
+            font-size: 20px;
+            margin-bottom: 12px;
+            border-right: 4px solid #38bdf8;
+            padding-right: 10px;
+        }
+
+        /* تنسيق القوائم */
+        ul, ol {
+            padding-right: 25px;
+            color: #cbd5e1;
+        }
+
+        li {
+            margin-bottom: 8px;
+            transition: color 0.2s ease;
+        }
+
+        li:hover {
+            color: #38bdf8;
+        }
+
+        /* تنسيق زر GitHub */
+        .github-link {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 24px;
+            background-color: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .github-link:hover {
+            background-color: #0284c7;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(56, 189, 248, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img class="profile-img" src="https://github.com/reh5802moha6942-bit/My-Personal-Profile-/blob/main/1707234110018.jpg?raw=true" alt="رمز الأمن السيبراني">
+
+        <h1>السلام عليكم، أنا ريحانة</h1>
+
+        <p class="bio">
+            أنا <strong>طالبة في جامعة صنعاء</strong>، أدرس في <strong>قسم الأمن السيبراني (Cybersecurity)</strong>.
+            أهتم بحماية الأنظمة والشبكات وتعلم تقنيات الويب الحديثة.
+        </p>
+
+        <hr>
+
+        <div class="section">
+            <h2>اهتماماتي ومجالاتي:</h2>
+            <ul>
+                <li>أمن المعلومات والشبكات</li>
+                <li>تحليل الثغرات وحماية البيانات</li>
+                <li>تطوير صفحات الويب باستخدام HTML و CSS</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>أهدافي الدراسية:</h2>
+            <ol>
+                <li>إتقان أساسيات البرمجة وتطوير الويب</li>
+                <li>التعمق في اختبارات الاختراق الأخلاقي</li>
+                <li>التخرج بامتياز في مجال الأمن السيبراني</li>
+            </ol>
+        </div>
+
+        <hr>
+
+        <p>للاطلاع على مشاريعي البرمجية:</p>
+        <a class="github-link" href="https://github.com/reh5802moha6942-bit/My-Personal-Profile-" target="_blank">
+            زيارة حسابي على منصة GitHub
+        </a>
+    </div>
+
+</body>
+</html>
